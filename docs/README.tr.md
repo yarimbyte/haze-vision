@@ -20,6 +20,10 @@ tanıdık yüz    ->  "Hoş geldin Ayşe."
 tanımadığı yüz ->  "Tanımadığım biri."
 ```
 
+Bugün kendi asistanımızın kamerası böyle görüyor. Kasa ekranındaki kendi yüzüne bakıp "Tanımıyorum" diyor.
+
+<img src="images/unknown-face.jpg" width="480" alt="Kamera görüntüsü: kasa ekranındaki yüz çerçeve içinde ve &quot;Tanımıyorum&quot; etiketiyle">
+
 ## Nasıl davranacak
 
 - Yalnızca izin verdiğiniz kamerayı açar, izni geri alınca durur.
