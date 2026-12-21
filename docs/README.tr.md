@@ -2,8 +2,6 @@
 
 [🇬🇧 English](../README.md)
 
-**Ev projeniz tanıştırdığınız kişileri tanısın, görüntü hiçbir yere gitmesin.**
-
 Birçok akıllı kamera görüntüyü sizin yönetmediğiniz bir sunucuya gönderir. Bu proje tanımayı kendi bilgisayarınızda yapar: siz tanıştırırsınız, o tanır, evden bir şey çıkmaz.
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
