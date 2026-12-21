@@ -2,7 +2,7 @@
 
 [🇬🇧 English](../README.md)
 
-Birçok akıllı kamera görüntüyü sizin yönetmediğiniz bir sunucuya gönderir. Bu proje tanımayı kendi bilgisayarınızda yapar: siz tanıştırırsınız, o tanır, evden bir şey çıkmaz.
+Kaydettiğiniz kişileri kameradan, kendi bilgisayarınızda tanır.
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
 > dönüştürüyorum.

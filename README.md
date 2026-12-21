@@ -2,7 +2,7 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-Many smart cameras send their images to a server you do not control. This does the recognising on your own computer: you introduce people, it knows them, nothing leaves the house.
+Recognises the people you register from a camera, on your own computer.
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
 > can install.
