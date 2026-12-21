@@ -28,7 +28,11 @@ unknown face   ->  "Somebody I do not know."
 
 Built with: Python
 
-The code, its license and an installation guide will arrive together. Have a case it should cover? Open an issue, in
+The code and an installation guide will arrive together. Have a case it should cover? Open an issue, in
 English or Turkish.
+
+## License
+
+[Apache License 2.0](LICENSE)
 
 More projects and videos: [yarimbyte](https://github.com/yarimbyte) · [YouTube](https://www.youtube.com/@yarimbyte) · [Instagram](https://www.instagram.com/yarimbyte)
