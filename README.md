@@ -20,6 +20,11 @@ known face     ->  "Welcome home, Ayşe."
 unknown face   ->  "Somebody I do not know."
 ```
 
+This is what our own assistant sees through its camera today. It looks at its own face on the case screen and says
+"Tanımıyorum", I do not know this one.
+
+<img src="docs/images/unknown-face.jpg" width="480" alt="A camera frame: the face on the screen of a computer case is framed and labelled as unknown, in Turkish">
+
 ## How it will behave
 
 - Opens only the camera you allow, and stops when you withdraw the permission.
